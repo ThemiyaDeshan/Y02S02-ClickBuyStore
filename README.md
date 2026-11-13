@@ -4,14 +4,6 @@ A full-stack mobile point-of-sale and credit management app built with **Flutter
 
 ---
 
-## Screenshots Overview
-
-| Login | Order | History | Admin Dashboard |
-|---|---|---|---|
-| Email/password auth | Cart + credit/cash payment | Expandable order cards + PDF receipt | User list with credit stats |
-
----
-
 ## Architecture
 
 ```
